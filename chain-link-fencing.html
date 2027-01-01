@@ -143,6 +143,18 @@
         }
         html { scroll-behavior: smooth; }
     </style>
+    <style>
+        /* Manual AdSense banner: never overlays content or the floating Call Us button. */
+        .fence-ad-section { display: none; }
+        .fence-ad-slot { display: none; }
+        @media (min-width: 900px) {
+            .fence-ad-section { display: block; padding: 48px 0; text-align: center; background: #f6f8f6; }
+            .fence-ad-slot { display: block; width: 468px; height: 60px; margin: 0 auto; }
+        }
+        @media (min-width: 1200px) {
+            .fence-ad-slot { width: 728px; height: 90px; }
+        }
+    </style>
 </head>
 <body>
 <nav>
@@ -385,6 +397,16 @@
     </div>
 </section>
 
+<!-- Optional advertisement, placed outside the quote form and navigation -->
+<div class="fence-ad-section" aria-label="Advertisement">
+    <small style="display:block;color:#647067;font-size:12px;margin-bottom:8px;">Advertisement</small>
+    <ins class="adsbygoogle fence-ad-slot"
+         data-ad-client="ca-pub-4054551579538300"
+         data-ad-slot="9123731724"></ins>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4054551579538300" crossorigin="anonymous"></script>
+    <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+
 <footer class="footer">
     <div class="footer-content">
         <div class="footer-section">
@@ -410,7 +432,7 @@
             </ul>
         </div>
     </div>
-    <div class="footer-bottom"><p>&copy; 2024 Manjunath Fencing. All rights reserved.</p></div>
+    <div class="footer-bottom"><p>&copy; 2024 Manjunath Fencing. All rights reserved. <a href="privacy.html" style="color:inherit;text-decoration:underline;">Privacy &amp; cookies</a></p></div>
 </footer>
 <script>
     const toggle = document.getElementById('mobileMenuToggle');
